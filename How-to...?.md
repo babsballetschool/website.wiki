@@ -2,3 +2,5 @@
 
 ## TODO
 * [ ] Create a directory
+* [ ] Insert an image
+* [ ] Upload an image
